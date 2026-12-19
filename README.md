@@ -2,6 +2,8 @@
 
 A responsive Streamlit prototype that combines YOLO11 object detection with MobileNetV2 material classification.
 
+App: https://ecocycle-energy.streamlit.app/
+
 ## Features
 
 - Responsive, light-themed interface with seven pages.
